@@ -1,6 +1,10 @@
 {
   "news": [
     {
+      "date": "2026-12-18",
+      "content": "LongSpark has been accepted to ICLR!"
+    },
+    {
       "date": "2026-10-26",
       "content": "The LongSpark preprint on efficient speculative decoding has been updated on arXiv."
     },
