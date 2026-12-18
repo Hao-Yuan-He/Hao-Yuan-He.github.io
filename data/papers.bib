@@ -1,14 +1,15 @@
 ---
 ---
 
-@misc{he2026longspark,
+@inproceedings{he2026longspark,
   abstract_source = {https://arxiv.org/abs/2609.37029v2},
-  abbr          = {Preprint},
+  abbr          = {ICLR},
   abstract      = {Speculative decoding accelerates autoregressive inference by verifying multiple draft tokens in a single target forward pass. However, as the context grows, existing state-of-the-art drafters become increasingly expensive, eroding the very efficiency advantage they are designed to provide. We argue that this scaling is unnecessary. A standalone language model must grow with its prefix because it is solely responsible for every token it produces. A drafter, by contrast, only proposes candidates; the target catches and corrects every error before any token is committed. The drafter's decoding cost can therefore be made entirely independent of the prefix length. We introduce LongSpark, a block-diffusion drafter that achieves this by extracting fixed-size, multiscale views from the target's verification pass, thereby eliminating the need for a growing persistent state. Extensive evaluations demonstrate that LongSpark achieves state-of-the-art end-to-end efficiency across multiple model scales and realistic serving conditions. Notably, it delivers the lowest time-per-output-token on long-context tasks while reducing the drafter's context state by several orders of magnitude.},
   author        = {Hao-Yuan He and Peng-Fei Liu and Chen Chen and Si Shen and Quan He and Runzhou Liu and Xinqi Li and Zhenhua Dong and Ming Li},
   equal_contrib = {Hao-Yuan He and Peng-Fei Liu},
   title         = {LongSpark: Efficient Speculative Decoding with a Fixed-Cost Parallel Drafter},
-  year          = {2026},
+  booktitle     = {International Conference on Learning Representations},
+  year          = {2027},
   eprint        = {2609.37029},
   archiveprefix = {arXiv},
   primaryclass  = {cs.LG},
